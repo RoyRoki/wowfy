@@ -33,6 +33,8 @@ export function ContactForm() {
 
             setStatus("success");
             setFormData({ email: "", message: "" });
+            const gtag = (window as Window & { gtag?: (...args: unknown[]) => void }).gtag;
+            gtag?.("event", "qualify_lead", { form_name: "footer_contact" });
 
             // Reset success message after 3 seconds
             setTimeout(() => setStatus("idle"), 3000);

@@ -1,33 +1,34 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
-import { Inter, Outfit, Manrope } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import { Providers } from "@/components/providers";
 import { CustomCursor } from "@/components/CustomCursor";
 import { GlobalLoader } from "@/components/ui/global-loader";
 
+// Fonts are self-hosted (variable latin subsets) so builds never depend on Google Fonts being reachable.
 // Display font - Bold geometric elegance for hero headlines
-const outfit = Outfit({
-  subsets: ["latin"],
+const outfit = localFont({
+  src: "./fonts/outfit-latin-wght-normal.woff2",
   variable: "--font-outfit",
   display: "swap",
-  weight: ["700", "800"],
+  weight: "100 900",
 });
 
 // Heading font - Open, precise, distinctive for section titles
-const manrope = Manrope({
-  subsets: ["latin"],
+const manrope = localFont({
+  src: "./fonts/manrope-latin-wght-normal.woff2",
   variable: "--font-manrope",
   display: "swap",
-  weight: ["500", "600", "700"],
+  weight: "200 800",
 });
 
 // Body font - Screen-optimized clarity for readability
-const interDisplay = Inter({
-  subsets: ["latin"],
+const interDisplay = localFont({
+  src: "./fonts/inter-latin-wght-normal.woff2",
   variable: "--font-inter",
   display: "swap",
-  weight: ["400", "500"],
+  weight: "100 900",
 });
 
 const SITE_NAME = "RokiRoy Digital";

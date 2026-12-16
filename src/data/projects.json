@@ -153,6 +153,78 @@
         "results": "Live in production at linkgen.pro with 80+ active users and 50+ paid subscriptions a month, redirecting in under 100ms."
     },
     {
+        "id": "fluttersiliguri",
+        "title": "Flutter Siliguri — Interactive Community Platform",
+        "year": "2026",
+        "role": "Design & Full-Stack Engineering",
+        "description": "Custom Darjeeling & Siliguri themed web platform for a 500-member Flutter & Dart developer community across North Bengal and Sikkim — built with scroll-synced SVGs, Framer Motion, GSAP, Hill Radio, and a playable 404 runner game.",
+        "tech": [
+            "React",
+            "TypeScript",
+            "Tailwind CSS",
+            "Framer Motion",
+            "GSAP",
+            "Cloudflare Pages"
+        ],
+        "projectType": "Community & Creative",
+        "image": "/projects/Works_Best/FlutterSiliguri/images/hero-light.webp",
+        "liveUrl": "https://www.fluttersiliguri.in/",
+        "featured": true,
+        "deviceType": "laptop",
+        "screenshots": [
+            "/projects/Works_Best/FlutterSiliguri/images/hero-light.webp",
+            "/projects/Works_Best/FlutterSiliguri/images/toy-train.webp",
+            "/projects/Works_Best/FlutterSiliguri/images/widget-plant.webp",
+            "/projects/Works_Best/FlutterSiliguri/images/hero-dark.webp"
+        ],
+        "screenshotInfo": [
+            {
+                "title": "Kanchenjunga & Siliguri Hero",
+                "description": "Custom layered SVG landscape featuring Kanchenjunga peaks, terraced tea gardens, totos, Hill Radio, and an interactive flying Dash mascot.",
+                "features": [
+                    "Custom SVG",
+                    "Scroll Parallax",
+                    "Interactive Mascot"
+                ]
+            },
+            {
+                "title": "DHR Toy Train Scroll Track",
+                "description": "Darjeeling Himalayan Railway 0-4-0 steam engine whose wheels and coupling rods calculate rotation directly from scroll MotionValues.",
+                "features": [
+                    "MotionValue Math",
+                    "Horizontal Track",
+                    "DHR Theme"
+                ]
+            },
+            {
+                "title": "Widget-to-Tea-Plant Morph",
+                "description": "24-point path interpolation that morphs a Flutter widget tree smoothly into a Darjeeling tea plant as visitors scroll.",
+                "features": [
+                    "Path Morphing",
+                    "Zero Morph Lib",
+                    "Framer Motion"
+                ]
+            },
+            {
+                "title": "Night Mode & 404 Runner Game",
+                "description": "Header mountain toggle transforms the entire scene to midnight mode with lit windows and headlights, paired with a playable Dash runner game on /404.",
+                "features": [
+                    "Dark Theme",
+                    "404 Mini-Game",
+                    "Hill Radio"
+                ]
+            }
+        ],
+        "metrics": {
+            "members": "500+",
+            "stack": "React + Motion",
+            "craft": "100% Custom SVG"
+        },
+        "problem": "Local developer communities usually settle for plain Meetup links or generic SaaS templates that feel disconnected from the city and builders they represent.",
+        "solution": "Engineered a custom cultural web experience around Siliguri and Darjeeling motifs — scroll-linked DHR Toy Train rods, a widget-tree-to-tea-plant morph, live Hill Radio, and a playable 404 game.",
+        "results": "Live on Cloudflare Pages serving 500+ community members across North Bengal and Sikkim, with full technical breakdowns published on Hashnode and Medium."
+    },
+    {
         "id": "formula-shop",
         "title": "The Formula Shop",
         "year": "2025",

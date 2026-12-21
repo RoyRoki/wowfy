@@ -12,10 +12,18 @@ export const WEBSITE_ID = `${SITE_URL}/#website`;
 export const FOUNDER_ID = `${SITE_URL}/#roki-roy`;
 
 const SAME_AS = [
+  "https://royroki.in",
   "https://github.com/royroki",
-  "https://x.com/MRrokiroy",
+  "https://x.com/rokiroydev",
   "https://linkedin.com/in/rokiroy",
-  "https://www.instagram.com/rokiroydev/",
+  "https://www.instagram.com/rokiroy.in/",
+  "https://www.youtube.com/@itsrokiroy",
+  "https://peerlist.io/rokiroydev",
+  "https://www.producthunt.com/@roki_roy1",
+  "https://rokiroydev.hashnode.dev",
+  "https://dev.to/rokiroydev",
+  "https://medium.com/@rokiroy2207",
+  "https://www.npmjs.com/~rokiroy",
 ];
 
 /**

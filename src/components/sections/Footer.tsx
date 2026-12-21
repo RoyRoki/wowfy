@@ -9,6 +9,7 @@ import { SplitText } from "gsap/SplitText";
 import { ParticleTextEffect } from "@/components/ui/interactive-text-particle";
 import { ContactForm } from "@/components/ui/contact-form";
 
+import { Globe, Youtube, PenLine, Package, Rocket, Users } from "lucide-react";
 import socialsData from "@/data/socials.json";
 
 import { useMobileDetect } from "@/hooks/useMobileDetect";
@@ -20,9 +21,16 @@ const NAME_TRANSLATIONS = ["রকি রায়", "रोकी रॉय", "
 
 const iconMap: Record<string, React.ReactNode> = {
     GitHub: <GitHubIcon />,
+    X: <TwitterIcon />,
     Twitter: <TwitterIcon />,
     LinkedIn: <LinkedInIcon />,
     Instagram: <InstagramIcon />,
+    Freelance: <Globe className="w-5 h-5" />,
+    YouTube: <Youtube className="w-5 h-5" />,
+    Peerlist: <Users className="w-5 h-5" />,
+    ProductHunt: <Rocket className="w-5 h-5" />,
+    Writing: <PenLine className="w-5 h-5" />,
+    Package: <Package className="w-5 h-5" />,
 };
 
 export function Footer() {
@@ -109,7 +117,7 @@ export function Footer() {
                         initial={{ opacity: 0, y: 20 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
-                        className="flex items-center gap-4"
+                        className="flex flex-wrap items-center justify-center gap-4"
                     >
                         {socialLinks.map((social) => (
                             <motion.a
@@ -119,6 +127,9 @@ export function Footer() {
                                 whileHover={{ scale: 1.1 }}
                                 whileTap={{ scale: 0.95 }}
                                 aria-label={social.name}
+                                title={social.name}
+                                target="_blank"
+                                rel="noopener noreferrer me"
                             >
                                 {iconMap[social.icon]}
                             </motion.a>

@@ -1,7 +1,7 @@
 {
     "socialLinks": [
         {
-            "name": "Freelance",
+            "name": "RokiRoy Freelance",
             "href": "https://royroki.in",
             "icon": "Freelance"
         },
@@ -11,7 +11,7 @@
             "icon": "GitHub"
         },
         {
-            "name": "X",
+            "name": "X (Twitter)",
             "href": "https://x.com/rokiroydev",
             "icon": "Twitter"
         },
@@ -43,22 +43,22 @@
         {
             "name": "Hashnode",
             "href": "https://rokiroydev.hashnode.dev",
-            "icon": "Writing"
+            "icon": "Hashnode"
         },
         {
             "name": "Dev.to",
             "href": "https://dev.to/rokiroydev",
-            "icon": "Writing"
+            "icon": "DevTo"
         },
         {
             "name": "Medium",
             "href": "https://medium.com/@rokiroy2207",
-            "icon": "Writing"
+            "icon": "Medium"
         },
         {
             "name": "npm",
             "href": "https://www.npmjs.com/~rokiroy",
-            "icon": "Package"
+            "icon": "Npm"
         }
     ],
     "contactHeading": "Get in touch",
